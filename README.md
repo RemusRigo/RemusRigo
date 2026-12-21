@@ -11,12 +11,31 @@
 ## My Projects:
 
 * 2026
-   * 2026-05-30: Port Redirect ![Lang](https://img.shields.io/badge/Language-Delphi-blue)
+
+   * 2026-07-07: RRNotepad ![Lang](https://img.shields.io/badge/Language-C-blue)
+      * A C Notepad replica for learning purposes
+
+   * 2026-05-30: Port Redirect ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
+
+   * 2026-05-08: AutoLogon ![Lang](https://img.shields.io/badge/Language-VB.NET-blue)
+
+* 2012
+
+   * 2012-03-26??: Quick Launcher ![Lang](https://img.shields.io/badge/Language-C%23-blue)
+      * A system tray launcher for Windows system folders
+
 * 2008
-   * 2008-01-26: Address Book ![Lang](https://img.shields.io/badge/Language-Delphi-blue)
-      * Works with Microsoft Access Database
-   * 2008-xx-xx: Address Book (Works with .INI files) ![Lang](https://img.shields.io/badge/Language-Delphi-blue)
-   * 2008-xx-xx: [Agenda](https://github.com/RemusRigo/Agenda-Rec-Delphi): Agenda that with records in streams ![Lang](https://img.shields.io/badge/Language-Delphi-blue)
+
+   * 2008-xx-xx??: Address Book ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
+      * Agenda that stores records in a Microsoft Access Database / for learning purposes
+
+   * 2008-xx-xx??: Address Book (Works with .INI files) ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
+      * Agenda that stores records in .ini files / for learning purposes
+
+   * 2008-xx-xx??: [Agenda](https://github.com/RemusRigo/Agenda-Rec-Delphi) ![Lang](https://img.shields.io/badge/Language-Delphi-blue)
+      * Agenda that with records in streams for learning purposes
+
 * 2007
-   * 2007-06-20: Whisperer ![Lang](https://img.shields.io/badge/Language-Delphi-blue)
+
+   * 2007-06-20: Whisperer ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
 
