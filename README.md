@@ -16,7 +16,7 @@
      ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
      ![IDE](https://img.shields.io/badge/IDE-Delphi-purple)
 
-   * 2026-07-07: RRNotepad ![Lang](https://img.shields.io/badge/Language-C-blue): A C Notepad replica for learning purposes
+   * 2026-07-07: RRNotepad: A C Notepad replica for learning purposes
      ![Lang](https://img.shields.io/badge/Language-C-blue)
      ![IDE](https://img.shields.io/badge/IDE-VisualStudio-purple)
 
@@ -51,6 +51,28 @@
    * 2026-03-08: [Quick Launcher](https://github.com/RemusRigo/QuickLauncher-VB.NET): A system tray launcher for Windows system folders
      ![Lang](https://img.shields.io/badge/Language-VB.NET-blue)
      ![IDE](https://img.shields.io/badge/IDE-VisualStudio-purple)
+
+* 2025
+
+   * 2025-06-20: KeyBoard Shortcuts ScreenSaver: a screensaver that shows keyboard shortcuts and their description
+     ![Lang](https://img.shields.io/badge/Language-FreePascal-blue)
+     ![IDE](https://img.shields.io/badge/IDE-Lazarus-purple)
+
+   * 2025-06-09: [Backup My Config](https://github.com/RemusRigo/BackupMyConfig-PowerShell): a PowerShell GUI script to back up & restore your application configurations and drivers
+     ![Lang](https://img.shields.io/badge/Language-PowerShell-blue)
+     ![IDE](https://img.shields.io/badge/IDE-Notepad-purple)
+
+   * 2025-05-22: [Backup My Project](https://github.com/RemusRigo/BackupMyProject-PowerShell): A PowerShell script that archives a project folder (or file) into a zip file, from the **Send to** menu
+     ![Lang](https://img.shields.io/badge/Language-PowerShell-blue)
+     ![IDE](https://img.shields.io/badge/IDE-Notepad-purple)
+
+   * 2025-05-13: [EXIF Renamer](https://github.com/RemusRigo/EXIFRenamer-PowerShell): A PowerShell GUI script that renames RAW photos using their EXIF data
+     ![Lang](https://img.shields.io/badge/Language-PowerShell-blue)
+     ![IDE](https://img.shields.io/badge/IDE-Notepad-purple)
+
+   * 2025-03-16: [Software Installer](https://github.com/RemusRigo/SoftwareInstaller-PowerShell): A PowerShell GUI script to install, uninstall and update software with the winget package manager
+     ![Lang](https://img.shields.io/badge/Language-PowerShell-blue)
+     ![IDE](https://img.shields.io/badge/IDE-Notepad-purple)
 
 * 2012
 
