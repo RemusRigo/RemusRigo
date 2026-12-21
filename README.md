@@ -24,9 +24,18 @@
 
    * 2026-05-08: [AutoLogon](https://github.com/RemusRigo/AutoLogon-Delphi) ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
 
+   * 2026-03-19: [Quick Launcher](https://github.com/RemusRigo/QuickLauncher-Delphi) rewritten ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
+      * A system tray launcher for Windows system folders
+
+   * 2026-03-18: [Quick Launcher](https://github.com/RemusRigo/QuickLauncher-CSharp) ![Lang](https://img.shields.io/badge/Language-C%23-blue)
+      * A system tray launcher for Windows system folders
+
+   * 2026-03-08: [Quick Launcher](https://github.com/RemusRigo/QuickLauncher-VB.NET) ![Lang](https://img.shields.io/badge/Language-VB.NET-blue)
+      * A system tray launcher for Windows system folders
+
 * 2012
 
-   * 2012-03-26??: Quick Launcher ![Lang](https://img.shields.io/badge/Language-C%23-blue)
+   * 2012-03-26: [Quick Launcher](https://github.com/RemusRigo/QuickLauncher-Delphi) ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
       * A system tray launcher for Windows system folders
 
 * 2009
