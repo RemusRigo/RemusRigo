@@ -12,10 +12,16 @@
 
 * 2026
 
+   * 2026-07-29: [RRFMCLI](https://github.com/RemusRigo/RRFMCLI-Delphi) ![Lang](https://img.shields.io/badge/Language-Delphi-blue)
+      * Remus Rigo File Manager CLI, a Windows file utility for the command line
+
    * 2026-07-07: RRNotepad ![Lang](https://img.shields.io/badge/Language-C-blue)
       * A C Notepad replica for learning purposes
 
    * 2026-05-30: [Port Redirect](https://github.com/RemusRigo/PortRedirect-Delphi) ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
+
+   * 2026-05-22: [SysPurge](https://github.com/RemusRigo/SysPurge-Delphi) ![Lang](https://img.shields.io/badge/Language-Delphi-blue)
+      * A Windows cleaner utility
 
    * 2026-05-16: [NetScan](https://github.com/RemusRigo/NetScan-Delphi) ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
 
@@ -40,27 +46,31 @@
 
 * 2009
 
-   * 2009-12-19: [OSI](https://github.com/RemusRigo/OSI-Delphi) ![Lang](https://img.shields.io/badge/Language-Delphi-blue)
-      * OS Information, a Windows operating system and hardware information utility
+   * 2009-12-06: [OSI](https://github.com/RemusRigo/OSI-Delphi): OS Information, a Windows operating system and hardware information utility
+     ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
+     ![IDE](https://img.shields.io/badge/IDE-Delphi-purple)
 
-   * 2009-12-04: [Printer Switch](https://github.com/RemusRigo/PrinterSwitch-Delphi) ![Lang](https://img.shields.io/badge/Language-Delphi-blue)
-      * A system tray tool to select the default printer
+   * 2009-10-23: [Printer Manager](https://github.com/RemusRigo/PrinterSwitch-Delphi): A system tray tool to select the default printer
+     ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
+     ![IDE](https://img.shields.io/badge/IDE-Delphi-purple)
 
 * 2008
 
-   * 2008-xx-xx??: Address Book ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
+   * 2008-01-26??: Address Book ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
       * Agenda that stores records in a Microsoft Access Database / for learning purposes
 
-   * 2008-xx-xx??: Address Book (Works with .INI files) ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
+   * 2008-08-28??: Address Book (Works with .INI files) ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
       * Agenda that stores records in .ini files / for learning purposes
 
-   * 2008-xx-xx??: [Agenda](https://github.com/RemusRigo/Agenda-Rec-Delphi) ![Lang](https://img.shields.io/badge/Language-Delphi-blue)
-      * Agenda that with records in streams for learning purposes
-
-   * 2008-02-18: [OnScreen Clock](https://github.com/RemusRigo/OnScreenClock-Delphi) ![Lang](https://img.shields.io/badge/Language-Delphi-blue)
+   * 2008-02-06: [OnScreen Clock](https://github.com/RemusRigo/OnScreenClock-Delphi) ![Lang](https://img.shields.io/badge/Language-Delphi-blue)
       * A desktop clock above the taskbar, digital or analogue / for learning purposes
 
 * 2007
 
-   * 2007-06-20: Whisperer ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
+   * 2007-06-17: Whisperer v3.0 ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
+
+* 2006
+
+   * 2006-11-24??: [Agenda](https://github.com/RemusRigo/Agenda-Rec-Delphi) ![Lang](https://img.shields.io/badge/Language-Delphi-blue)
+      * Agenda that with records in streams for learning purposes
 
