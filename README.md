@@ -17,7 +17,9 @@
 
    * 2026-05-30: Port Redirect ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
 
-   * 2026-05-08: AutoLogon ![Lang](https://img.shields.io/badge/Language-VB.NET-blue)
+   * 2026-05-16: [NetScan](https://github.com/RemusRigo/NetScan-Delphi) ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
+
+   * 2026-05-08: [AutoLogon](https://github.com/RemusRigo/AutoLogon-Delphi) ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
 
 * 2012
 
@@ -34,6 +36,9 @@
 
    * 2008-xx-xx??: [Agenda](https://github.com/RemusRigo/Agenda-Rec-Delphi) ![Lang](https://img.shields.io/badge/Language-Delphi-blue)
       * Agenda that with records in streams for learning purposes
+
+   * 2008-02-18: [OnScreen Clock](https://github.com/RemusRigo/OnScreenClock-Delphi) ![Lang](https://img.shields.io/badge/Language-Delphi-blue)
+      * A desktop clock above the taskbar, digital or analogue / for learning purposes
 
 * 2007
 
