@@ -15,9 +15,12 @@
    * 2026-07-07: RRNotepad ![Lang](https://img.shields.io/badge/Language-C-blue)
       * A C Notepad replica for learning purposes
 
-   * 2026-05-30: Port Redirect ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
+   * 2026-05-30: [Port Redirect](https://github.com/RemusRigo/PortRedirect-Delphi) ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
 
    * 2026-05-16: [NetScan](https://github.com/RemusRigo/NetScan-Delphi) ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
+
+   * 2026-05-13: [Printer Switch](https://github.com/RemusRigo/PrinterSwitch-Delphi) (rewritten) ![Lang](https://img.shields.io/badge/Language-Delphi-blue)
+      * A system tray tool to select the default printer
 
    * 2026-05-08: [AutoLogon](https://github.com/RemusRigo/AutoLogon-Delphi) ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
 
@@ -25,6 +28,14 @@
 
    * 2012-03-26??: Quick Launcher ![Lang](https://img.shields.io/badge/Language-C%23-blue)
       * A system tray launcher for Windows system folders
+
+* 2009
+
+   * 2009-12-19: [OSI](https://github.com/RemusRigo/OSI-Delphi) ![Lang](https://img.shields.io/badge/Language-Delphi-blue)
+      * OS Information, a Windows operating system and hardware information utility
+
+   * 2009-12-04: [Printer Switch](https://github.com/RemusRigo/PrinterSwitch-Delphi) ![Lang](https://img.shields.io/badge/Language-Delphi-blue)
+      * A system tray tool to select the default printer
 
 * 2008
 
