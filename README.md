@@ -12,9 +12,21 @@
 
 * 2026
 
+   * 2026-11-05: [Fireworks ScreenSaver](https://github.com/RemusRigo/FireworksScreenSaver-Python): A fireworks screensaver for Windows
+     ![Lang](https://img.shields.io/badge/Language-Python-blue)
+     ![IDE](https://img.shields.io/badge/IDE-VisualStudio-purple)
+
    * 2026-07-29: [RRFMCLI](https://github.com/RemusRigo/RRFMCLI-Delphi): Remus Rigo File Manager CLI, a Windows file utility for the command line
      ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
      ![IDE](https://img.shields.io/badge/IDE-Delphi-purple)
+
+   * 2026-07-26: [RRFMCLI](https://github.com/RemusRigo/RRFMCLI-Python): Remus Rigo File Manager CLI, a Windows file utility for the command line
+     ![Lang](https://img.shields.io/badge/Language-Python-blue)
+     ![IDE](https://img.shields.io/badge/IDE-VisualStudio-purple)
+
+   * 2026-07-09: [RRFMCLI](https://github.com/RemusRigo/RRFMCLI-Rust): Remus Rigo File Manager CLI, a Windows file utility for the command line
+     ![Lang](https://img.shields.io/badge/Language-Rust-blue)
+     ![IDE](https://img.shields.io/badge/IDE-VisualStudio-purple)
 
    * 2026-07-07: RRNotepad: A C Notepad replica for learning purposes
      ![Lang](https://img.shields.io/badge/Language-C-blue)
