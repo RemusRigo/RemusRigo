@@ -8,11 +8,11 @@
 
 ## My Projects:
 
-├──► <b>2026</b>
-│   ├──► 2026-11-11: <a href="https://github.com/RemusRigo/BezierScreenSaver-VB.NET">Bezier ScreenSaver</a>: A Bézier curves screensaver for Windows
-│   │     <img alt="Lang" src="https://img.shields.io/badge/Language-VB.NET-blue"> <img alt="IDE" src="https://img.shields.io/badge/IDE-VisualStudio-purple">
-│   │ 
-│   ├──► 2026-11-05: <a href="https://github.com/RemusRigo/FireworksScreenSaver-Python">Fireworks ScreenSaver</a>: A fireworks screensaver for Windows
+<br>├──► <b>2026</b>
+<br>│   ├──► 2026-11-11: <a href="https://github.com/RemusRigo/BezierScreenSaver-VB.NET">Bezier ScreenSaver</a>: A Bézier curves screensaver for Windows
+<br>│   │     <img alt="Lang" src="https://img.shields.io/badge/Language-VB.NET-blue"> <img alt="IDE" src="https://img.shields.io/badge/IDE-VisualStudio-purple">
+<br>│   │ 
+<br>│   ├──► 2026-11-05: <a href="https://github.com/RemusRigo/FireworksScreenSaver-Python">Fireworks ScreenSaver</a>: A fireworks screensaver for Windows
 │   │     <img alt="Lang" src="https://img.shields.io/badge/Language-Python-blue"> <img alt="IDE" src="https://img.shields.io/badge/IDE-VisualStudio-purple">
 │   │ 
 │   ├──► 2026-11-11: <a href="https://github.com/RemusRigo/BezierScreenSaver-VB.NET">Bezier ScreenSaver</a>: A Bézier curves screensaver for Windows
