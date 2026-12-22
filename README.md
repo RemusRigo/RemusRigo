@@ -13,24 +13,24 @@
 │   ├──► 2026-11-11: <a href="https://github.com/RemusRigo/BezierScreenSaver-VB.NET">Bezier ScreenSaver</a>: A Bézier curves screensaver for Windows
 │   │     <img alt="Lang" src="https://img.shields.io/badge/Language-VB.NET-blue"> <img alt="IDE" src="https://img.shields.io/badge/IDE-VisualStudio-purple">
 
-│   │
+│   │ 
 
 │   ├──► 2026-11-05: <a href="https://github.com/RemusRigo/FireworksScreenSaver-Python">Fireworks ScreenSaver</a>: A fireworks screensaver for Windows
 │   │     <img alt="Lang" src="https://img.shields.io/badge/Language-Python-blue"> <img alt="IDE" src="https://img.shields.io/badge/IDE-VisualStudio-purple">
-│   │
+│   │ 
 
 │   ├──► 2026-11-11: <a href="https://github.com/RemusRigo/BezierScreenSaver-VB.NET">Bezier ScreenSaver</a>: A Bézier curves screensaver for Windows
 │   │     <img alt="Lang" src="https://img.shields.io/badge/Language-VB.NET-blue"> <img alt="IDE" src="https://img.shields.io/badge/IDE-VisualStudio-purple">
 
-│   │
+│   │ 
 │   ├──► 2026-10-04: <a href="https://github.com/RemusRigo/BouncingMessagesScreenSaver-VB.NET">Bouncing Messages ScreenSaver</a>: Messages that bounce off the edges of your screens
 │   │     <img alt="Lang" src="https://img.shields.io/badge/Language-VB.NET-blue"> <img alt="IDE" src="https://img.shields.io/badge/IDE-VisualStudio-purple">
 
-│   │
+│   │ 
 │   ├──► 2026-09-06: <a href="https://github.com/RemusRigo/Bloodlines-VB.NET">Bloodlines</a>: A Windows family tree app
 │   │     <img alt="Lang" src="https://img.shields.io/badge/Language-VB.NET-blue"> <img alt="IDE" src="https://img.shields.io/badge/IDE-VisualStudio-purple">
 
-│   │
+│   │ 
 │   ├──► 2026-07-29: <a href="https://github.com/RemusRigo/RRFMCLI-Delphi">RRFMCLI</a>: Remus Rigo File Manager CLI, a Windows file utility for the command line
 │   │     <img alt="Lang" src="https://img.shields.io/badge/Language-Pascal-blue"> <img alt="IDE" src="https://img.shields.io/badge/IDE-Delphi-purple">
 
