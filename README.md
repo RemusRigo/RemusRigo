@@ -17,6 +17,10 @@
     ![Lang](https://img.shields.io/badge/Language-VB.NET-blue)
     ![IDE](https://img.shields.io/badge/IDE-VisualStudio-purple)
 
+  - 2026-11-28: [Lightning ScreenSaver](https://github.com/RemusRigo/LightningScreenSaver-VB.NET): A Lightning ScreenSaver for Windows
+    ![Lang](https://img.shields.io/badge/Language-VB.NET-blue)
+    ![IDE](https://img.shields.io/badge/IDE-VisualStudio-purple)
+
   - 2026-11-24: [Falling Components ScreenSaver](https://github.com/RemusRigo/FallingComponentsScreenSaver-VB.NET): A falling computer components ScreenSaver for Windows
     ![Lang](https://img.shields.io/badge/Language-VB.NET-blue)
     ![IDE](https://img.shields.io/badge/IDE-VisualStudio-purple)
@@ -90,6 +94,10 @@
     ![IDE](https://img.shields.io/badge/IDE-VisualStudio-purple)
 
   - 2026-04-23: [Caterpillar ScreenSaver](https://github.com/RemusRigo/CaterpillarScreenSaver-VB.NET): A caterpillar eating out your desktop
+    ![Lang](https://img.shields.io/badge/Language-VB.NET-blue)
+    ![IDE](https://img.shields.io/badge/IDE-VisualStudio-purple)
+
+  - 2026-04-23: [Matrix ScreenSaver](https://github.com/RemusRigo/MatrixScreenSaver-VB.NET): Another Matrix "digital rain" screensaver
     ![Lang](https://img.shields.io/badge/Language-VB.NET-blue)
     ![IDE](https://img.shields.io/badge/IDE-VisualStudio-purple)
 
