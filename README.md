@@ -12,15 +12,12 @@
 
 
 - **2026**
-
    - 2026-11-11: [Bezier ScreenSaver](https://github.com/RemusRigo/BezierScreenSaver-VB.NET): A Bézier curves screensaver for Windows
      ![Lang](https://img.shields.io/badge/Language-VB.NET-blue)
      ![IDE](https://img.shields.io/badge/IDE-VisualStudio-purple)
-
    - 2026-11-05: [Fireworks ScreenSaver](https://github.com/RemusRigo/FireworksScreenSaver-Python): A fireworks screensaver for Windows
      ![Lang](https://img.shields.io/badge/Language-Python-blue)
      ![IDE](https://img.shields.io/badge/IDE-VisualStudio-purple)
-
    - 2026-11-11: [Bezier ScreenSaver](https://github.com/RemusRigo/BezierScreenSaver-VB.NET): A Bézier curves screensaver for Windows
      ![Lang](https://img.shields.io/badge/Language-VB.NET-blue)
      ![IDE](https://img.shields.io/badge/IDE-VisualStudio-purple)
@@ -128,73 +125,73 @@
 
 - **2016**
 
-   * 2016-10-04: ecochim.eu (rewritten / backend part)
+   - 2016-10-04: ecochim.eu (rewritten / backend part)
      ![Lang](https://img.shields.io/badge/Language-HTML-blue)
      ![Lang](https://img.shields.io/badge/Language-CSS-blue)
      ![Lang](https://img.shields.io/badge/Language-PHP-blue)
      ![IDE](https://img.shields.io/badge/IDE-Notepad-purple)
 
-* **2014**
+- **2014**
 
-   * 2014-03-03: bikinijet.com (backend part)
+   - 2014-03-03: bikinijet.com (backend part)
      ![Lang](https://img.shields.io/badge/Language-HTML-blue)
      ![Lang](https://img.shields.io/badge/Language-CSS-blue)
      ![Lang](https://img.shields.io/badge/Language-JavaScript-blue)
      ![Lang](https://img.shields.io/badge/Language-PHP-blue)
      ![IDE](https://img.shields.io/badge/IDE-Notepad-purple)
 
-* **2012**
+- **2012**
 
-   * 2012-03-26: [Quick Launcher](https://github.com/RemusRigo/QuickLauncher-Delphi): A system tray launcher for Windows system folders
+   - 2012-03-26: [Quick Launcher](https://github.com/RemusRigo/QuickLauncher-Delphi): A system tray launcher for Windows system folders
      ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
      ![IDE](https://img.shields.io/badge/IDE-Delphi-purple)
 
-* **2011**
+- **2011**
 
-   * 2011-03-11: ecochim.eu (backend part)
+   - 2011-03-11: ecochim.eu (backend part)
      ![Lang](https://img.shields.io/badge/Language-HTML-blue)
      ![Lang](https://img.shields.io/badge/Language-PHP-blue)
      ![IDE](https://img.shields.io/badge/IDE-Notepad-purple)
 
-* **2009**
+- **2009**
 
-   * 2009-12-06: [OSI](https://github.com/RemusRigo/OSI-Delphi): OS Information, a Windows operating system and hardware information utility
+   - 2009-12-06: [OSI](https://github.com/RemusRigo/OSI-Delphi): OS Information, a Windows operating system and hardware information utility
      ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
      ![IDE](https://img.shields.io/badge/IDE-Delphi-purple)
 
-   * 2009-10-23: [Printer Manager](https://github.com/RemusRigo/PrinterSwitch-Delphi): A system tray tool to select the default printer
+   - 2009-10-23: [Printer Manager](https://github.com/RemusRigo/PrinterSwitch-Delphi): A system tray tool to select the default printer
      ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
      ![IDE](https://img.shields.io/badge/IDE-Delphi-purple)
 
-* **2008**
+- **2008**
 
-   * 2008-01-26??: Address Book: Agenda that stores records in a Microsoft Access Database / for learning purposes
+   - 2008-01-26??: Address Book: Agenda that stores records in a Microsoft Access Database / for learning purposes
      ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
      ![IDE](https://img.shields.io/badge/IDE-Delphi-purple)
 
-   * 2008-08-28??: Address Book: Agenda that stores records in .ini files / for learning purposes
+   - 2008-08-28??: Address Book: Agenda that stores records in .ini files / for learning purposes
      ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
      ![IDE](https://img.shields.io/badge/IDE-Delphi-purple)
 
-   * 2008-02-06: [OnScreen Clock](https://github.com/RemusRigo/OnScreenClock-Delphi): A desktop clock above the taskbar, digital or analogue / for learning purposes
+   - 2008-02-06: [OnScreen Clock](https://github.com/RemusRigo/OnScreenClock-Delphi): A desktop clock above the taskbar, digital or analogue / for learning purposes
      ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
      ![IDE](https://img.shields.io/badge/IDE-Delphi-purple)
 
-* **2007**
+- **2007**
 
-   * 2007-06-17: Whisperer v3.0
+   - 2007-06-17: Whisperer v3.0
      ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
      ![IDE](https://img.shields.io/badge/IDE-Delphi-purple)
 
-* **2006**
+- **2006**
 
-   * 2006-11-24??: [Agenda](https://github.com/RemusRigo/Agenda-Rec-Delphi): Agenda that with records in streams for learning purposes
+   - 2006-11-24??: [Agenda](https://github.com/RemusRigo/Agenda-Rec-Delphi): Agenda that with records in streams for learning purposes
      ![Lang](https://img.shields.io/badge/Language-Pascal-blue)
      ![IDE](https://img.shields.io/badge/IDE-Delphi-purple)
 
-* **2005**
+- **2005**
 
-   * 2005-04-02: Rock-Pages.ro
+   - 2005-04-02: Rock-Pages.ro
      ![Lang](https://img.shields.io/badge/Language-HTML-blue)
      ![Lang](https://img.shields.io/badge/Language-CSS-blue)
      ![Lang](https://img.shields.io/badge/Language-PHP-blue)
